@@ -1,5 +1,11 @@
 # 🌦️ SkyCast - Real-Time Weather Forecast
 
+## Live Demo
+
+**Live Website:** https://skycast-weather-9llwn8fwy-prayash-projects.vercel.app
+
+**GitHub Repository:** https://github.com/prayash0909/Realtime-Weather-Forecast
+
 SkyCast is a responsive weather forecasting web application built with React and Material UI. It uses the OpenWeatherMap API to provide real-time weather information for searched cities and the user's current location.
 
 ## ✨ Features
