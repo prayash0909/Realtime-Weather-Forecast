@@ -680,3 +680,70 @@ input {
     animation-duration: 0.01ms !important;
   }
 }
+/* Prevent horizontal overflow on smaller screens */
+html,
+body,
+#root {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+.weather-app,
+.dashboard-container,
+.weather-content,
+.forecast-section,
+.hourly-section {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.weather-content,
+.forecast-section,
+.hourly-section,
+.forecast-grid,
+.hourly-grid {
+  box-sizing: border-box;
+}
+
+.forecast-card,
+.hourly-card {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.forecast-card .MuiCardContent-root,
+.hourly-card .MuiCardContent-root {
+  min-width: 0;
+  padding: 12px;
+}
+
+.forecast-description,
+.hourly-description {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 650px) {
+  .weather-app {
+    overflow-x: hidden;
+  }
+
+  .forecast-grid,
+  .hourly-grid,
+  .weather-metrics {
+    width: 100%;
+    min-width: 0;
+  }
+
+  .hourly-section > .MuiCard-root {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    padding: 16px 8px;
+  }
+
+  .hourly-section .recharts-responsive-container {
+    max-width: 100%;
+  }
+}

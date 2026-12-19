@@ -50,7 +50,7 @@ function HourlyForecast({ hourly, unit }) {
           <ResponsiveContainer width="100%" height="100%">
             <LineChart
               data={chartData}
-              margin={{ top: 10, right: 20, left: 0, bottom: 5 }}
+              margin={{ top: 10, right: 10, left: 0, bottom: 5 }}
             >
               <CartesianGrid
                 strokeDasharray="3 3"
