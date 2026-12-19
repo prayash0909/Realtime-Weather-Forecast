@@ -27,6 +27,24 @@ SkyCast is a responsive weather forecasting web application built with React and
 - Responsive design for desktop and mobile screens.
 - Last updated timestamp.
 
+## 📸 Screenshots
+
+### Desktop Dashboard
+
+![Desktop Dashboard](screenshots/desktop-dashboard.png)
+
+### Weather Forecast
+
+![Forecast Section](screenshots/forecast-section.png)
+
+### Mobile Dashboard
+
+![Mobile View](screenshots/mobile-view.png)
+
+### Mobile Forecast
+
+![Mobile Forecast](screenshots/mobile-forecast.png)
+
 ## 🛠️ Tech Stack
 
 - React.js
@@ -84,25 +102,52 @@ Weather data is provided by the [OpenWeatherMap API](https://openweathermap.org/
 
 You need your own API key to run this project locally.
 
-## 📁 Project Structure
+## Project Structure
 
-```text
 Realtime-Weather-Forecast/
 ├── public/
+├── screenshots/
+│ ├── desktop-dashboard.png
+│ ├── forecast-section.png
+│ ├── mobile-view.png
+│ └── mobile-forecast.png
 ├── src/
-│   ├── components/
-│   │   ├── InfoBox.jsx
-│   │   ├── Forecast.jsx
-│   │   └── HourlyForecast.jsx
-│   ├── WeatherApp.jsx
-│   ├── App.css
-│   └── index.css
-├── .env
+│ ├── components/
+│ │ ├── InfoBox.jsx
+│ │ ├── Forecast.jsx
+│ │ └── HourlyForecast.jsx
+│ ├── WeatherApp.jsx
+│ ├── App.css
+│ └── index.css
+├── .env.example
 ├── .gitignore
 ├── index.html
 ├── package.json
 └── README.md
-```
+
+## 🧪 Testing and Validation
+
+The project was checked using the following commands:
+
+- `npm run lint` - Completed without reported ESLint errors.
+- `npm run build` - Production build completed successfully.
+
+The application was manually checked for:
+
+- City weather search.
+- Current location detection.
+- Celsius and Fahrenheit conversion.
+- Hourly and 5-day forecasts.
+- Invalid city search handling.
+- Responsive layout on desktop and mobile screens.
+
+## ⚠️ Known Limitations
+
+- An active OpenWeatherMap API key is required.
+- Weather information depends on OpenWeatherMap API availability.
+- The production build currently displays a large JavaScript bundle warning.
+
+---
 
 ## 👨‍💻 Author
 
@@ -110,7 +155,3 @@ Realtime-Weather-Forecast/
 
 - GitHub: [prayash0909](https://github.com/prayash0909)
 - LinkedIn: [Prayash Kumar Sabar](https://www.linkedin.com/in/prayashkumarsabar/)
-
----
-
-⭐ If you find this project useful, consider giving it a star!
